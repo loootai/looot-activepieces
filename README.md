@@ -45,6 +45,7 @@ A typical flow is Search Catalog, then Inspect Operation to read the exact field
 ```bash
 npm ci --ignore-scripts
 npm run build
+npm test   # builds, then checks the request each action sends; no network
 ```
 
 Request shapes match the public n8n node, https://github.com/loootai/n8n-nodes-looot. Dependency versions are pinned: `@activepieces/pieces-framework` 0.32.0, `@activepieces/pieces-common` 0.12.5, `@activepieces/shared` 0.95.1.
